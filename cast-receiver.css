@@ -1,0 +1,53 @@
+/* Resonance — Styled Media Receiver for Google Cast */
+
+/* Dark background matching the app's aurora theme */
+body {
+  background: #0A0A0F !important;
+  font-family: 'Helvetica Neue', 'Arial', sans-serif !important;
+}
+
+/* Album art styling */
+.media-artwork,
+#player .media-artwork {
+  border-radius: 16px !important;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Track info text */
+.media-info,
+#player .media-info {
+  color: #EEEDF2 !important;
+}
+
+/* Title */
+.media-title,
+.media-info .media-title {
+  color: #EEEDF2 !important;
+  font-weight: 500 !important;
+  font-size: 1.4em !important;
+}
+
+/* Subtitle (artist) */
+.media-subtitle,
+.media-info .media-subtitle {
+  color: rgba(238, 237, 242, 0.55) !important;
+  font-weight: 400 !important;
+}
+
+/* Progress bar — aurora gradient accent */
+.progress-bar .progress,
+#player .progress {
+  background: linear-gradient(90deg, #7EB8DA, #B48EDB, #E8A0BF) !important;
+}
+
+/* Progress bar background track */
+.progress-bar,
+#player .progress-bar {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Watermark / branding area */
+#castReceiverManager .watermark,
+.watermark {
+  opacity: 0 !important;
+}
